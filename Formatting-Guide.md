@@ -8,6 +8,7 @@ Before
 ```py
 rule a:
     input: "foo.txt"
+# this function does f all
 def f():
     pass
 ```
